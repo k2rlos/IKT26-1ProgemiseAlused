@@ -9,15 +9,16 @@
             //Mõlema meetodi sees on tekst, mis ütleb vastavalt
             //Hello ja Goodbye
             //peale seda tuleb meetod välja kutsuda
-
-            static void SayHello()
-            {
-                Console.WriteLine("Hello");
-            }
-            static void SayGoodbye()
-            {
-                Console.WriteLine("Goodbye");
-            }
         }
+        static void SayHello()
+        {
+            Console.WriteLine("Hello");
+        }
+
+        static void SayGoodbye()
+        {
+            Console.WriteLine("Goodbye");
+        }
+
     }
 }
